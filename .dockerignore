@@ -1,0 +1,7 @@
+data/
+*.db
+frontend/node_modules/
+frontend/dist/
+.git/
+.idea/
+.DS_Store
